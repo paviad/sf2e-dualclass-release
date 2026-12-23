@@ -48,3 +48,8 @@ up the world first.
 - Game system **Starfinder 2e** (`sf2e`)
 - Module **Pathfinder Anachronism** (`pf2e-anachronism`), for the Pathfinder classes:
   `https://raw.githubusercontent.com/foundryvtt/pf2e/v14-dev/module.pf2e-anachronism.json`
+
+## Support
+
+SF2e Dual Classing is free, and every feature stays free. If it has helped your game, you can
+[buy me a coffee on Ko-fi](https://ko-fi.com/aviadpineles47076).
